@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/parentLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@drawable/backgroundpics">   <!-- 👈 Added background -->
+
+    <!-- Timer Text (Top-Right) -->
+    <TextView
+        android:id="@+id/timerText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Timer: "
+        android:textSize="18sp"
+        android:textColor="@android:color/holo_red_dark"
+        android:visibility="gone"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_margin="12dp"/>
+
+    <Button
+        android:id="@+id/slot1"
+        android:layout_width="150dp"
+        android:layout_height="80dp"
+        android:text="Slot 1"
+        app:layout_constraintTop_toBottomOf="@id/timerText"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="40dp"/>
+
+    <Button
+        android:id="@+id/slot2"
+        android:layout_width="150dp"
+        android:layout_height="80dp"
+        android:text="Slot 2"
+        app:layout_constraintTop_toBottomOf="@id/slot1"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="60dp"/>
+
+    <Button
+        android:id="@+id/slot3"
+        android:layout_width="150dp"
+        android:layout_height="80dp"
+        android:text="Slot 3"
+        app:layout_constraintTop_toBottomOf="@id/slot2"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="90dp"/>
+
+    <Button
+        android:id="@+id/slot4"
+        android:layout_width="150dp"
+        android:layout_height="80dp"
+        android:text="Slot 4"
+        app:layout_constraintTop_toBottomOf="@id/slot3"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="50dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

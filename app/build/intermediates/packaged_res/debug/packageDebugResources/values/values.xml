@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">ParkingReservationApp</string>
+    <string name="firebase_database_url" translatable="false">https://car-reservation-e1eea-default-rtdb.firebaseio.com</string>
+    <string name="gcm_defaultSenderId" translatable="false">650843711829</string>
+    <string name="google_api_key" translatable="false">AIzaSyBmlWrHSubnN1brw24kHJG9leEUj9guct8</string>
+    <string name="google_app_id" translatable="false">1:650843711829:android:a564f4158855c609b867dc</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyBmlWrHSubnN1brw24kHJG9leEUj9guct8</string>
+    <string name="google_storage_bucket" translatable="false">car-reservation-e1eea.firebasestorage.app</string>
+    <string name="project_id" translatable="false">car-reservation-e1eea</string>
+    <style name="Theme.ParkingReservationApp" parent="Theme.AppCompat.DayNight.DarkActionBar">
+        
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorSecondary">@color/teal_200</item>
+    </style>
+</resources>
